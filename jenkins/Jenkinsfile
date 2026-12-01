@@ -23,7 +23,7 @@ pipeline {
         }
         stage('Complete') {
             steps {
-                echo 'Job Complete! Amazing!'
+                echo 'Job Complete! Great news!'
             }
         }
     }
